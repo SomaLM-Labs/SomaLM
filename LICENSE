@@ -1,0 +1,29 @@
+MIT License (SomaLM Open Body SDK & Integration Examples)
+
+Copyright (c) 2026 Soma Labs (@ygbyny)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the SDK scripts, API specifications, and integration examples in this
+repository (the "SDK Software"), to deal in the SDK Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the SDK Software, and to permit
+persons to whom the SDK Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the SDK Software.
+
+THE SDK SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+-------------------------------------------------------------------------------
+SomaStudio & SomaLM Binary Runtime Trial Notice
+-------------------------------------------------------------------------------
+The precompiled SomaStudio portable executable (`SomaStudio.exe`) and encrypted
+neural motor expansion packages (`*.somapak`) distributed via GitHub Releases
+are proprietary software of Soma Labs. They are provided free of charge for
+personal evaluation, local AI / .VRM companion use, and developer integration
+testing. Reverse engineering, redistribution of extracted weights, or commercial
+deployment requires a commercial license from Soma Labs
+(Contact: hutaoyinyuewoaiya@gmail.com | X: https://x.com/ygbyny).
