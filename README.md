@@ -1,6 +1,10 @@
 # Soma Studio v0.2.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25176342.svg)](https://doi.org/10.5281/zenodo.25176342)
+
 **Real-Time 480 Hz Pure-CPU Physical Body for Local LLMs (0% GPU / 0 MB VRAM • 100% Free Forever & Air-Gapped Offline)**
+
+> 📄 **Technical Report & Benchmark Dataset (`SomaForce-DB v1.1`, CERN Zenodo):** [https://doi.org/10.5281/zenodo.25176342](https://doi.org/10.5281/zenodo.25176342)
 
 <p align="center">
   <b>0 Pre-Baked Keyframes · 0 Blend Trees · 0 MB GPU VRAM · Any Custom <code>.VRM</code> / <code>.GLB</code> Avatar · Open Local Body API</b><br/>
@@ -52,6 +56,34 @@ Once `SomaStudio.exe` is running, any language can read proprioception and drive
   - `examples/minimal_body_api.py` — minimal zero-dependency HTTP control script
   - `examples/ollama_body_agent.py` — local Ollama proprioceptive agent (`python examples/ollama_body_agent.py --model llama3.2`)
   - `examples/sillytavern_body_bridge.py` — OpenAI-compatible proxy for SillyTavern (`python examples/sillytavern_body_bridge.py --upstream http://127.0.0.1:11434/v1 --port 7865`)
+
+---
+
+## 📄 Technical Report & Biomechanical Benchmark (`SomaForce-DB`)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25176342.svg)](https://doi.org/10.5281/zenodo.25176342)
+
+- **Technical Report & Open Academic Benchmark (`SomaForce-Mini v1.0`, `CC-BY-NC-4.0`)**: [**10.5281/zenodo.25176342**](https://doi.org/10.5281/zenodo.25176342) *(CERN Zenodo Permanent Archive)*
+- **Verified `480 Hz` Zero-Wrench Closed-Loop Findings**:
+  - **`14.7×` Idle Metabolic Savings & `62.2×` Lower Contact Jerk** via emergent adaptive antagonist co-activation (`32.59 W_eq` quiet stance vs. `479.96 W_eq` frozen-rigid baseline) without any human EMG supervision.
+  - **`100%` (`8/8` Azimuths) `115 N` Thorax Impulse Survival** (`433.3 ms` mean balance recovery; strict `0.0000 N` pelvis root assist), whereas frozen-rigid and frozen-passive baselines suffer `0/8` topple/buckling (*The Compliance–Stiffness Paradox*).
+  - **`8.39 ms/frame` (`119.2 FPS` equiv.) Pure-CPU Runtime** with **`0% GPU / 0 MB VRAM`**.
+
+### Citation (BibTeX)
+
+```bibtex
+@techreport{gao2026somaforcedb,
+  author      = {Gao, Zichen},
+  title       = {{SomaForce-DB}: Emergent Antagonist Stiffness and Joint Torque Dynamics in Zero-Wrench 480 {Hz} Humanoid Control without {EMG} Supervision},
+  institution = {Soma Labs},
+  address     = {Macau SAR, China},
+  year        = {2026},
+  month       = dec,
+  version     = {v1.1},
+  doi         = {10.5281/zenodo.25176342},
+  url         = {https://doi.org/10.5281/zenodo.25176342}
+}
+```
 
 ---
 
