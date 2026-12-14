@@ -1,6 +1,6 @@
 # Soma Studio v0.2.0
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25176342.svg)](https://doi.org/10.5281/zenodo.25176342)
+[![DOI](https://img.shields.io/badge/CERN_Zenodo_DOI-10.5281%2Fzenodo.25176342-007ec6?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25176342)
 
 **Real-Time 480 Hz Pure-CPU Physical Body for Local LLMs (0% GPU / 0 MB VRAM • 100% Free Forever & Air-Gapped Offline)**
 
@@ -61,7 +61,7 @@ Once `SomaStudio.exe` is running, any language can read proprioception and drive
 
 ## 📄 Technical Report & Biomechanical Benchmark (`SomaForce-DB`)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25176342.svg)](https://doi.org/10.5281/zenodo.25176342)
+[![DOI](https://img.shields.io/badge/CERN_Zenodo_DOI-10.5281%2Fzenodo.25176342-007ec6?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25176342)
 
 - **Technical Report & Open Academic Benchmark (`SomaForce-Mini v1.0`, `CC-BY-NC-4.0`)**: [**10.5281/zenodo.25176342**](https://doi.org/10.5281/zenodo.25176342) *(CERN Zenodo Permanent Archive)*
 - **Verified `480 Hz` Zero-Wrench Closed-Loop Findings**:
