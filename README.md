@@ -1,6 +1,7 @@
 # Soma Studio v0.2.0
 
-[![DOI](https://img.shields.io/badge/CERN_Zenodo_DOI-10.5281%2Fzenodo.25176342-007ec6?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25176342)
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264330.svg)](https://doi.org/10.5281/zenodo.25264330)
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25176342.svg)](https://doi.org/10.5281/zenodo.25176342)
 
 **Real-Time 480 Hz Pure-CPU Physical Body for Local LLMs (0% GPU / 0 MB VRAM • 100% Free Forever & Air-Gapped Offline)**
 
@@ -82,6 +83,37 @@ Once `SomaStudio.exe` is running, any language can read proprioception and drive
   version     = {v1.1},
   doi         = {10.5281/zenodo.25176342},
   url         = {https://doi.org/10.5281/zenodo.25176342}
+}
+```
+
+---
+
+## Academic Publications & Citation
+
+- **Theoretical Preprint (Dec 2026):** Zichen Gao, *"Gauge-Invariant Latent Subspace Expansion and Disjoint-Submanifold Velocity-Field Consolidation for Zero-Wrench Continuous Physical Control"*, Soma Labs & Macau University of Science and Technology (MUST). Official CERN Zenodo DOI: [`10.5281/zenodo.25264330`](https://doi.org/10.5281/zenodo.25264330)
+- **Biomechanical Benchmark Dataset (Dec 2026):** Zichen Gao, *"SomaForce-DB v1.1: Subcutaneous Multi-Contact Neuromuscular Dark-Matter Dynamics Under Zero-Wrench Control"*, Soma Labs. Official CERN Zenodo DOI: [`10.5281/zenodo.25176342`](https://doi.org/10.5281/zenodo.25176342)
+
+```bibtex
+@misc{gao2026gauge,
+  author       = {Gao, Zichen},
+  title        = {{Gauge-Invariant Latent Subspace Expansion and Disjoint-Submanifold Velocity-Field Consolidation for Zero-Wrench Continuous Physical Control}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0},
+  doi          = {10.5281/zenodo.25264330},
+  url          = {https://doi.org/10.5281/zenodo.25264330}
+}
+
+@dataset{gao2026somaforce,
+  author       = {Gao, Zichen},
+  title        = {{SomaForce-DB: Subcutaneous Multi-Contact Neuromuscular Dark-Matter Dynamics Under Zero-Wrench Control}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.1},
+  doi          = {10.5281/zenodo.25176342},
+  url          = {https://doi.org/10.5281/zenodo.25176342}
 }
 ```
 
